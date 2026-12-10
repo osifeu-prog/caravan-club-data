@@ -1,0 +1,21 @@
+[
+ {
+  "beds": 3,
+  "blocked": [
+   "2027-06-12",
+   "2027-06-13",
+   "2027-06-14"
+  ],
+  "desc": "קרוואן מעולה למשפחות עם מזגן ומטבח",
+  "id": "REDACTED",
+  "long_term": null,
+  "name": "הקראוון של אליהו זהר",
+  "passengers": 4,
+  "photos": 3,
+  "price_mid": 800,
+  "price_weekend": 1200,
+  "promo": "10% הנחה למשלמים בקריפטו",
+  "size": "6",
+  "wallet_discount": 5
+ }
+]

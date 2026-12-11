@@ -7,7 +7,12 @@
   "long_term": null,
   "name": "הקראוון של אליהו זהר",
   "passengers": 4,
-  "photos": 3,
+  "photo": "AgACAgQAAxkBAAIBgGsVqzu4z6Aea_-oHMVT7SnCAvtIAAJuEmsb_n-pUB3zE_JURnrAAQADAgADeAADPQQ",
+  "photos": [
+   "AgACAgQAAxkBAAIBgGsVqzu4z6Aea_-oHMVT7SnCAvtIAAJuEmsb_n-pUB3zE_JURnrAAQADAgADeAADPQQ",
+   "AgACAgQAAxkBAAIBgmsVq0J_7ou2E0bYSvZsMCj7_CAmAAJvEmsb_n-pUA13k6idmN4CAQADAgADeQADPQQ",
+   "AgACAgQAAxkBAAIBhGsVq0fnL9wfiIQ-ZbryDo_4ZMq4AAJxEmsb_n-pUCYtfqt3IPK-AQADAgADeQADPQQ"
+  ],
   "price_mid": 800,
   "price_weekend": 1200,
   "promo": "5% הנחה למשלמים בקריפטו",

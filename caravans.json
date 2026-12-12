@@ -3,7 +3,7 @@
   "beds": 3,
   "blocked": [],
   "desc": "קרוואן מעולה למשפחות עם מזגן ומטבח",
-  "id": "REDACTED",
+  "id": "c1879473636ed",
   "long_term": null,
   "name": "הקראוון של אליהו זהר",
   "passengers": 4,
@@ -12,7 +12,6 @@
   "price_mid": 800,
   "price_weekend": 1200,
   "promo": "5% הנחה למשלמים בקריפטו",
-  "public_id": "caravan-001",
   "size": "6",
   "wallet_discount": 5
  }

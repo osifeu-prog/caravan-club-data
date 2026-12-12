@@ -7,12 +7,7 @@
   "long_term": null,
   "name": "הקראוון של אליהו זהר",
   "passengers": 4,
-  "photo": "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/AgACAgQAAxkBAAIBgGsVqzu4z6Aea_-oHMVT7SnCAvtIAAJuEmsb_n-pUB3zE_JURnrAAQADAgADeAADPQQ.jpg",
-  "photos": [
-   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/AgACAgQAAxkBAAIBgGsVqzu4z6Aea_-oHMVT7SnCAvtIAAJuEmsb_n-pUB3zE_JURnrAAQADAgADeAADPQQ.jpg",
-   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/AgACAgQAAxkBAAIBgmsVq0J_7ou2E0bYSvZsMCj7_CAmAAJvEmsb_n-pUA13k6idmN4CAQADAgADeQADPQQ.jpg",
-   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/AgACAgQAAxkBAAIBhGsVq0fnL9wfiIQ-ZbryDo_4ZMq4AAJxEmsb_n-pUCYtfqt3IPK-AQADAgADeQADPQQ.jpg"
-  ],
+  "photos": 3,
   "price_mid": 800,
   "price_weekend": 1200,
   "promo": "5% הנחה למשלמים בקריפטו",

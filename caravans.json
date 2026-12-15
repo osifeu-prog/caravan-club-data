@@ -3,10 +3,19 @@
   "beds": 3,
   "blocked": [],
   "desc": "קרוואן מעולה למשפחות עם מזגן ומטבח",
+  "guest_photos": [],
   "id": "c1879473636ed",
   "long_term": null,
   "name": "הקראוון של אליהו זהר",
+  "owner": {
+   "id": "c1879473636ed",
+   "name": "הקראוון של אליהו זהר"
+  },
   "passengers": 4,
+  "payment_methods": [
+   "crypto",
+   "bit"
+  ],
   "photo": "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/a7c46fa25e68908e.jpg",
   "photo_urls": [
    "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/a7c46fa25e68908e.jpg",
@@ -17,6 +26,9 @@
   "price_mid": 800,
   "price_weekend": 1200,
   "promo": "5% הנחה למשלמים בקריפטו",
+  "rating_avg": null,
+  "reviews": [],
+  "reviews_count": 0,
   "size": "6",
   "wallet_discount": 5
  }

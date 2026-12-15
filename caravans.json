@@ -26,9 +26,14 @@
   "price_mid": 800,
   "price_weekend": 1200,
   "promo": "5% הנחה למשלמים בקריפטו",
-  "rating_avg": null,
-  "reviews": [],
-  "reviews_count": 0,
+  "rating_avg": 5.0,
+  "reviews": [
+   {
+    "stars": 5,
+    "text": "היה מושלם"
+   }
+  ],
+  "reviews_count": 1,
   "size": "6",
   "wallet_discount": 5
  }

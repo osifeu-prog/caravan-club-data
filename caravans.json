@@ -16,9 +16,11 @@
    "crypto",
    "bit"
   ],
-  "photo": "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/edd91b9264c0d9b8.jpg",
+  "photo": "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/a7c46fa25e68908e.jpg",
   "photo_urls": [
-   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/edd91b9264c0d9b8.jpg"
+   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/a7c46fa25e68908e.jpg",
+   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/edd91b9264c0d9b8.jpg",
+   "https://raw.githubusercontent.com/osifeu-prog/caravan-club-data/main/photos/5709ceff3a9eef14.jpg"
   ],
   "photos": 3,
   "price_mid": 800,
